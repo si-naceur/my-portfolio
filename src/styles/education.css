@@ -1,0 +1,183 @@
+/* EDUCATION / CERTS / LANGUAGES */
+.edu-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+.block-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #C8D1DB;
+  margin-bottom: 20px;
+}
+.block-label svg {
+  color: var(--accent);
+}
+.edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.edu-card {
+  padding: 28px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.edu-period {
+  display: inline-block;
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+}
+.edu-degree {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #F0F3F6;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.edu-track {
+  font-size: 15px;
+  color: #D5DCE3;
+  margin-bottom: 10px;
+}
+.edu-school {
+  font-size: 15px;
+  color: #AAB3BE;
+  line-height: 1.7;
+  margin-bottom: 2px;
+}
+.edu-location {
+  font-size: 14px;
+  color: #7F8A96;
+}
+.edu-note {
+  margin-top: 16px;
+  display: inline-block;
+  font-size: 13px;
+  color: #D7E6A6;
+  padding: 8px 12px;
+  background: rgba(185,240,106,0.06);
+  border: 1px solid rgba(185,240,106,0.14);
+  border-radius: 5px;
+}
+
+/* Certs */
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cert-card {
+  padding: 22px 24px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color var(--transition);
+}
+.cert-card:hover {
+  border-color: rgba(255,255,255,0.14);
+}
+.cert-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+.cert-name {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #F0F3F6;
+  line-height: 1.4;
+}
+.cert-year {
+  font-size: 13px;
+  color: #8E98A4;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-family: 'Sora', system-ui, sans-serif;
+}
+.cert-issuer {
+  font-size: 14px;
+  color: #B5BFC9;
+  margin-bottom: 4px;
+}
+.cert-type {
+  font-size: 12px;
+  color: #7F8A96;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.cert-details {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+.cert-details li {
+  font-size: 12px;
+  color: #C9D2DC;
+  padding: 5px 10px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 4px;
+}
+
+/* Languages */
+.lang-card {
+  padding: 20px 24px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+}
+.lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.lang-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.lang-row:first-of-type {
+  padding-top: 0;
+}
+.lang-name {
+  font-size: 15px;
+  color: #E8ECEF;
+  font-weight: 500;
+}
+.lang-level {
+  font-size: 14px;
+  color: #A6AFB8;
+}
+
+@media (max-width: 980px) {
+  .edu-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+}
+@media (max-width: 560px) {
+  .edu-card { padding: 22px; }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0C10"/>
+      <stop offset="100%" stop-color="#141922"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B9F06A"/>
+      <stop offset="100%" stop-color="#5EE6C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="180" r="260" fill="#B9F06A" fill-opacity="0.06"/>
+  <circle cx="980" cy="180" r="180" fill="#5EE6C4" fill-opacity="0.05"/>
+  <rect x="80" y="280" width="180" height="4" rx="2" fill="url(#accent)"/>
+  <text x="80" y="240" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#9AA3AE" letter-spacing="8">PORTFOLIO</text>
+  <text x="80" y="360" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#F4F6F8">Naceur Zidi</text>
+  <text x="80" y="420" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#B9F06A">Edge AI · Computer Vision · Embedded AI · Software Development</text>
+  <text x="80" y="500" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#9AA3AE">Information Systems Engineering Student — Sfax, Tunisia</text>
+  <text x="1080" y="560" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5A6470" text-anchor="end">naceur-zidi</text>
+</svg>
